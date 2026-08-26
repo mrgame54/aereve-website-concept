@@ -43,6 +43,9 @@ To run the website locally:
     npm install
     npm run dev
 ```
+To run via GitHub Pages:
+  1. Open the link
+     https://mrgame54.github.io/aereve-website-concept/
 
 ---
 
